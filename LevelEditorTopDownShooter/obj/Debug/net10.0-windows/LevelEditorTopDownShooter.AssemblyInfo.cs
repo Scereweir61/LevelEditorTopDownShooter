@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LevelEditorTopDownShooter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec03f417032e344d1e47fa5c7b04d19407c893fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("LevelEditorTopDownShooter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LevelEditorTopDownShooter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
