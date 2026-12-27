@@ -171,7 +171,7 @@ namespace LevelEditorTopDownShooter
             _stroke = new();
             var changes = _redo.Pop();
 
-            for (int i = changes.Count - 1; i >= 0; i++)
+            for (int i = 0; i < changes.Count; i++)
             {
                 changes[i].Tile.Type = changes[i].NewType;
             }
